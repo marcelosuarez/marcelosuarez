@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @marcelosuarez
 - 👀 I’m interested in C#, ML, PowerQuery
 - 🌱 I’m currently learning ??
-- 📫 Reach me on Twitter @redwolf_system or at Instagram @marcelosuarez_official
+- 📫  Instagram @marcelo.suarez.r
 
 <!---
 marcelosuarez/marcelosuarez is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
